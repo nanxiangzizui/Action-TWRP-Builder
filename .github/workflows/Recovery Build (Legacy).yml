@@ -85,7 +85,7 @@ jobs:
             xsltproc bc ccache lib32readline-dev lib32z1-dev liblz4-tool libncurses-dev libsdl1.2-dev \
             libwxgtk3.0-gtk3-dev libxml2 lzop pngcrush schedtool squashfs-tools \
             imagemagick libbz2-dev lzma ncftp qemu-user-static libstdc++-10-dev python3 tar \
-            libncurses5 libtinfo5 lib32ncurses5 lib32tinfo5
+            libncurses5 libtinfo5
 
     - name: Install OpenJDK
       uses: actions/setup-java@v4
